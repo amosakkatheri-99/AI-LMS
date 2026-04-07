@@ -1,0 +1,24 @@
+/* App-specific styles - remove default Vite styles and add your own */
+.app-container {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Remove the default Vite styles since we're using Tailwind */
+/* Keep only if you need specific animations for your app */
+
+/* If you want to keep the logo animation, you can move it here */
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.logo-spin {
+  animation: logo-spin infinite 20s linear;
+}
+
+/* Any other app-specific styles */
